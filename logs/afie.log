@@ -7442,3 +7442,154 @@ ConnectionRefusedError: [WinError 1225] The remote computer refused the network 
 2026-10-23 13:31:05 - afie.main - INFO - ✅ WEEK 7-8 MODULES INTEGRATED: 0/5 active
 2026-10-23 13:31:05 - afie.main - INFO - ✅ DISEASE DIAGNOSIS: active (AgriYouthNet-Context+)
 2026-10-23 13:31:05 - afie.main - INFO - ============================================================
+2026-11-05 10:27:55 - afie.database.base - INFO - Database engine created with pool size: 20
+2026-11-05 10:30:26 - afie.database.base - INFO - Database engine created with pool size: 20
+2026-11-05 10:30:33 - afie.database.base - INFO - Database engine created with pool size: 20
+2026-11-05 10:30:55 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:30:55 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:30:55 - afie.advanced_routes - INFO - ✅ Week 7-8 modules imported successfully from actual locations
+2026-11-05 10:30:55 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:30:55 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:30:55 - afie.advanced_routes - INFO - ✅ Week 7-8 modules initialized successfully
+2026-11-05 10:30:56 - afie.main - INFO - ============================================================
+2026-11-05 10:30:56 - afie.main - INFO - STARTING AFIE SERVICE - WEEK 7-8 + DISEASE DIAGNOSIS
+2026-11-05 10:30:56 - afie.main - INFO - Environment: development
+2026-11-05 10:30:56 - afie.main - INFO - Debug Mode: True
+2026-11-05 10:30:56 - afie.main - INFO - ============================================================
+2026-11-05 10:30:56 - afie.main - INFO - Initializing database connection...
+2026-11-05 10:31:01 - afie.database.base - INFO - Database engine created with pool size: 20
+2026-11-05 10:31:21 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:31:22 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:31:22 - afie.advanced_routes - INFO - ✅ Week 7-8 modules imported successfully from actual locations
+2026-11-05 10:31:22 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:31:22 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:31:22 - afie.advanced_routes - INFO - ✅ Week 7-8 modules initialized successfully
+2026-11-05 10:31:22 - afie.main - INFO - ============================================================
+2026-11-05 10:31:22 - afie.main - INFO - STARTING AFIE SERVICE - WEEK 7-8 + DISEASE DIAGNOSIS
+2026-11-05 10:31:22 - afie.main - INFO - Environment: development
+2026-11-05 10:31:22 - afie.main - INFO - Debug Mode: True
+2026-11-05 10:31:22 - afie.main - INFO - ============================================================
+2026-11-05 10:31:22 - afie.main - INFO - Initializing database connection...
+2026-11-05 10:31:26 - afie.database.base - INFO - Database engine created with pool size: 20
+2026-11-05 10:31:37 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:31:38 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:31:38 - afie.advanced_routes - INFO - ✅ Week 7-8 modules imported successfully from actual locations
+2026-11-05 10:31:38 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:31:38 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:31:38 - afie.advanced_routes - INFO - ✅ Week 7-8 modules initialized successfully
+2026-11-05 10:31:38 - afie.main - INFO - ============================================================
+2026-11-05 10:31:38 - afie.main - INFO - STARTING AFIE SERVICE - WEEK 7-8 + DISEASE DIAGNOSIS
+2026-11-05 10:31:38 - afie.main - INFO - Environment: development
+2026-11-05 10:31:38 - afie.main - INFO - Debug Mode: True
+2026-11-05 10:31:38 - afie.main - INFO - ============================================================
+2026-11-05 10:31:38 - afie.main - INFO - Initializing database connection...
+2026-11-05 10:31:43 - afie.database.base - INFO - Database engine created with pool size: 20
+2026-11-05 10:31:53 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:31:53 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:31:53 - afie.advanced_routes - INFO - ✅ Week 7-8 modules imported successfully from actual locations
+2026-11-05 10:31:53 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:31:53 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:31:53 - afie.advanced_routes - INFO - ✅ Week 7-8 modules initialized successfully
+2026-11-05 10:31:53 - afie.main - INFO - ============================================================
+2026-11-05 10:31:53 - afie.main - INFO - STARTING AFIE SERVICE - WEEK 7-8 + DISEASE DIAGNOSIS
+2026-11-05 10:31:53 - afie.main - INFO - Environment: development
+2026-11-05 10:31:53 - afie.main - INFO - Debug Mode: True
+2026-11-05 10:31:53 - afie.main - INFO - ============================================================
+2026-11-05 10:31:53 - afie.main - INFO - Initializing database connection...
+2026-11-05 10:31:56 - afie.database.base - INFO - Database engine created with pool size: 20
+2026-11-05 10:32:03 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:32:03 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:32:03 - afie.advanced_routes - INFO - ✅ Week 7-8 modules imported successfully from actual locations
+2026-11-05 10:32:03 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:32:03 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:32:03 - afie.advanced_routes - INFO - ✅ Week 7-8 modules initialized successfully
+2026-11-05 10:32:04 - afie.main - INFO - ============================================================
+2026-11-05 10:32:04 - afie.main - INFO - STARTING AFIE SERVICE - WEEK 7-8 + DISEASE DIAGNOSIS
+2026-11-05 10:32:04 - afie.main - INFO - Environment: development
+2026-11-05 10:32:04 - afie.main - INFO - Debug Mode: True
+2026-11-05 10:32:04 - afie.main - INFO - ============================================================
+2026-11-05 10:32:04 - afie.main - INFO - Initializing database connection...
+2026-11-05 10:32:04 - afie.main - INFO - ✓ Database tables verified/created
+2026-11-05 10:32:04 - afie.main - INFO - ✓ Connected to PostgreSQL: PostgreSQL 17.6 on x86_64-windows, compiled by msvc-19.44.35213, 64-bit
+2026-11-05 10:32:04 - afie.main - INFO - Initializing Redis connection...
+2026-11-05 10:32:06 - afie.main - INFO - ✓ Redis connection established
+2026-11-05 10:32:06 - afie.main - INFO - Initializing disease diagnosis model...
+2026-11-05 10:32:18 - afie.disease_model - INFO - Loading TFLite model: agriyouthnet_context_plus_int8.tflite
+2026-11-05 10:32:18 - afie.disease_model - INFO - ✓ Disease model loaded: v1.1b, 10 classes, size=176.8 KB
+2026-11-05 10:32:18 - afie.main - INFO - ✓ Disease model ready: v1.1b (176.82 KB, ? classes)
+2026-11-05 10:32:18 - afie.main - INFO - Checking feature flags...
+2026-11-05 10:32:18 - afie.main - INFO - ✓ Active features: farm_profiler, disease_diagnosis
+2026-11-05 10:32:18 - afie.main - INFO - ============================================================
+2026-11-05 10:32:18 - afie.main - INFO - ✅ AFIE SERVICE STARTED SUCCESSFULLY
+2026-11-05 10:32:18 - afie.main - INFO - ✅ WEEK 7-8 MODULES INTEGRATED: 0/5 active
+2026-11-05 10:32:18 - afie.main - INFO - ✅ DISEASE DIAGNOSIS: active (AgriYouthNet-Context+)
+2026-11-05 10:32:18 - afie.main - INFO - ============================================================
+2026-11-05 10:32:18 - afie.main - INFO - Shutting down AFIE service...
+2026-11-05 10:32:18 - afie.main - INFO - ✓ Disease model released
+2026-11-05 10:32:18 - afie.main - INFO - ✓ Redis connections closed
+2026-11-05 10:32:18 - afie.main - INFO - ✓ Database connections closed
+2026-11-05 10:32:18 - afie.main - INFO - ✅ AFIE service shutdown complete
+2026-11-05 10:32:21 - afie.database.base - INFO - Database engine created with pool size: 20
+2026-11-05 10:32:22 - afie.database.base - INFO - Database engine created with pool size: 20
+2026-11-05 10:32:28 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:32:28 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:32:28 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:32:28 - afie.advanced_routes - INFO - ✅ Week 7-8 modules imported successfully from actual locations
+2026-11-05 10:32:28 - afie.advanced_routes - INFO - ✅ Week 7-8 modules imported successfully from actual locations
+2026-11-05 10:32:28 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:32:28 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-05 10:32:28 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:32:28 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-05 10:32:28 - afie.advanced_routes - INFO - ✅ Week 7-8 modules initialized successfully
+2026-11-05 10:32:28 - afie.advanced_routes - INFO - ✅ Week 7-8 modules initialized successfully
+2026-11-05 10:32:29 - afie.main - INFO - ============================================================
+2026-11-05 10:32:29 - afie.main - INFO - ============================================================
+2026-11-05 10:32:29 - afie.main - INFO - STARTING AFIE SERVICE - WEEK 7-8 + DISEASE DIAGNOSIS
+2026-11-05 10:32:29 - afie.main - INFO - STARTING AFIE SERVICE - WEEK 7-8 + DISEASE DIAGNOSIS
+2026-11-05 10:32:29 - afie.main - INFO - Environment: development
+2026-11-05 10:32:29 - afie.main - INFO - Environment: development
+2026-11-05 10:32:29 - afie.main - INFO - Debug Mode: True
+2026-11-05 10:32:29 - afie.main - INFO - Debug Mode: True
+2026-11-05 10:32:29 - afie.main - INFO - ============================================================
+2026-11-05 10:32:29 - afie.main - INFO - ============================================================
+2026-11-05 10:32:29 - afie.main - INFO - Initializing database connection...
+2026-11-05 10:32:29 - afie.main - INFO - Initializing database connection...
+2026-11-05 10:32:29 - afie.main - INFO - ✓ Database tables verified/created
+2026-11-05 10:32:29 - afie.main - INFO - ✓ Connected to PostgreSQL: PostgreSQL 17.6 on x86_64-windows, compiled by msvc-19.44.35213, 64-bit
+2026-11-05 10:32:29 - afie.main - INFO - ✓ Connected to PostgreSQL: PostgreSQL 17.6 on x86_64-windows, compiled by msvc-19.44.35213, 64-bit
+2026-11-05 10:32:29 - afie.main - INFO - Initializing Redis connection...
+2026-11-05 10:32:29 - afie.main - INFO - Initializing Redis connection...
+2026-11-05 10:32:31 - afie.main - INFO - ✓ Redis connection established
+2026-11-05 10:32:31 - afie.main - INFO - ✓ Redis connection established
+2026-11-05 10:32:31 - afie.main - INFO - Initializing disease diagnosis model...
+2026-11-05 10:32:31 - afie.main - INFO - Initializing disease diagnosis model...
+2026-11-05 10:32:38 - afie.disease_model - INFO - Loading TFLite model: agriyouthnet_context_plus_int8.tflite
+2026-11-05 10:32:38 - afie.disease_model - INFO - Loading TFLite model: agriyouthnet_context_plus_int8.tflite
+2026-11-05 10:32:38 - afie.disease_model - INFO - ✓ Disease model loaded: v1.1b, 10 classes, size=176.8 KB
+2026-11-05 10:32:38 - afie.main - INFO - ✓ Disease model ready: v1.1b (176.82 KB, ? classes)
+2026-11-05 10:32:38 - afie.main - INFO - Checking feature flags...
+2026-11-05 10:32:38 - afie.main - INFO - ✓ Active features: farm_profiler, disease_diagnosis
+2026-11-05 10:32:38 - afie.main - INFO - ============================================================
+2026-11-05 10:32:38 - afie.disease_model - INFO - ✓ Disease model loaded: v1.1b, 10 classes, size=176.8 KB
+2026-11-05 10:32:38 - afie.main - INFO - ✅ AFIE SERVICE STARTED SUCCESSFULLY
+2026-11-05 10:32:38 - afie.main - INFO - ✅ WEEK 7-8 MODULES INTEGRATED: 0/5 active
+2026-11-05 10:32:38 - afie.main - INFO - ✅ DISEASE DIAGNOSIS: active (AgriYouthNet-Context+)
+2026-11-05 10:32:38 - afie.main - INFO - ============================================================
+2026-11-05 10:32:38 - afie.main - INFO - ✓ Disease model ready: v1.1b (176.82 KB, ? classes)
+2026-11-05 10:32:38 - afie.main - INFO - Checking feature flags...
+2026-11-05 10:32:38 - afie.main - INFO - ✓ Active features: farm_profiler, disease_diagnosis
+2026-11-05 10:32:38 - afie.main - INFO - ============================================================
+2026-11-05 10:32:38 - afie.main - INFO - ✅ AFIE SERVICE STARTED SUCCESSFULLY
+2026-11-05 10:32:38 - afie.main - INFO - ✅ WEEK 7-8 MODULES INTEGRATED: 0/5 active
+2026-11-05 10:32:38 - afie.main - INFO - ✅ DISEASE DIAGNOSIS: active (AgriYouthNet-Context+)
+2026-11-05 10:32:38 - afie.main - INFO - ============================================================
+2026-11-05 10:55:49 - afie.main - INFO - Shutting down AFIE service...
+2026-11-05 10:55:49 - afie.main - INFO - Shutting down AFIE service...
+2026-11-05 10:55:49 - afie.main - INFO - ✓ Disease model released
+2026-11-05 10:55:49 - afie.main - INFO - ✓ Disease model released
+2026-11-05 10:55:49 - afie.main - INFO - ✓ Redis connections closed
+2026-11-05 10:55:49 - afie.main - INFO - ✓ Redis connections closed
+2026-11-05 10:55:49 - afie.main - INFO - ✓ Database connections closed
+2026-11-05 10:55:49 - afie.main - INFO - ✓ Database connections closed
+2026-11-05 10:55:49 - afie.main - INFO - ✅ AFIE service shutdown complete
+2026-11-05 10:55:49 - afie.main - INFO - ✅ AFIE service shutdown complete
