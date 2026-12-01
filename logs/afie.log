@@ -7593,3 +7593,59 @@ ConnectionRefusedError: [WinError 1225] The remote computer refused the network 
 2026-11-05 10:55:49 - afie.main - INFO - ✓ Database connections closed
 2026-11-05 10:55:49 - afie.main - INFO - ✅ AFIE service shutdown complete
 2026-11-05 10:55:49 - afie.main - INFO - ✅ AFIE service shutdown complete
+2026-11-24 07:19:02 - afie.database.base - INFO - Database engine created with pool size: 20
+2026-11-24 07:19:17 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-24 07:19:18 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-24 07:19:18 - afie.advanced_routes - INFO - ✅ Week 7-8 modules imported successfully from actual locations
+2026-11-24 07:19:18 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-24 07:19:18 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-24 07:19:18 - afie.advanced_routes - INFO - ✅ Week 7-8 modules initialized successfully
+2026-11-24 07:19:18 - afie.main - INFO - ============================================================
+2026-11-24 07:19:18 - afie.main - INFO - STARTING AFIE SERVICE - WEEK 7-8 + DISEASE DIAGNOSIS
+2026-11-24 07:19:18 - afie.main - INFO - Environment: development
+2026-11-24 07:19:18 - afie.main - INFO - Debug Mode: True
+2026-11-24 07:19:18 - afie.main - INFO - ============================================================
+2026-11-24 07:19:18 - afie.main - INFO - Initializing database connection...
+2026-11-24 07:19:18 - afie.main - INFO - ✓ Database tables verified/created
+2026-11-24 07:19:18 - afie.main - INFO - ✓ Connected to PostgreSQL: PostgreSQL 17.6 on x86_64-windows, compiled by msvc-19.44.35213, 64-bit
+2026-11-24 07:19:18 - afie.main - INFO - Initializing Redis connection...
+2026-11-24 07:19:20 - afie.main - INFO - ✓ Redis connection established
+2026-11-24 07:19:20 - afie.main - INFO - Initializing disease diagnosis model...
+2026-11-24 07:19:31 - afie.disease_model - INFO - Loading TFLite model: agriyouthnet_context_plus_int8.tflite
+2026-11-24 07:19:31 - afie.disease_model - INFO - ✓ Disease model loaded: v1.1b, 10 classes, size=176.8 KB
+2026-11-24 07:19:31 - afie.main - INFO - ✓ Disease model ready: v1.1b (176.82 KB, ? classes)
+2026-11-24 07:19:31 - afie.main - INFO - Checking feature flags...
+2026-11-24 07:19:31 - afie.main - INFO - ✓ Active features: farm_profiler, disease_diagnosis
+2026-11-24 07:19:31 - afie.main - INFO - ============================================================
+2026-11-24 07:19:31 - afie.main - INFO - ✅ AFIE SERVICE STARTED SUCCESSFULLY
+2026-11-24 07:19:31 - afie.main - INFO - ✅ WEEK 7-8 MODULES INTEGRATED: 0/5 active
+2026-11-24 07:19:31 - afie.main - INFO - ✅ DISEASE DIAGNOSIS: active (AgriYouthNet-Context+)
+2026-11-24 07:19:31 - afie.main - INFO - ============================================================
+2026-11-24 16:55:10 - afie.database.base - INFO - Database engine created with pool size: 20
+2026-11-24 16:55:25 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-24 16:55:25 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-24 16:55:25 - afie.advanced_routes - INFO - ✅ Week 7-8 modules imported successfully from actual locations
+2026-11-24 16:55:26 - model_manager - INFO - ✅ ModelManager initialized with registry at ./models/registry
+2026-11-24 16:55:26 - etl_pipeline - INFO - ✅ ETLPipeline initialized
+2026-11-24 16:55:26 - afie.advanced_routes - INFO - ✅ Week 7-8 modules initialized successfully
+2026-11-24 16:55:26 - afie.main - INFO - ============================================================
+2026-11-24 16:55:26 - afie.main - INFO - STARTING AFIE SERVICE - WEEK 7-8 + DISEASE DIAGNOSIS
+2026-11-24 16:55:26 - afie.main - INFO - Environment: development
+2026-11-24 16:55:26 - afie.main - INFO - Debug Mode: True
+2026-11-24 16:55:26 - afie.main - INFO - ============================================================
+2026-11-24 16:55:26 - afie.main - INFO - Initializing database connection...
+2026-11-24 16:55:26 - afie.main - INFO - ✓ Database tables verified/created
+2026-11-24 16:55:26 - afie.main - INFO - ✓ Connected to PostgreSQL: PostgreSQL 17.6 on x86_64-windows, compiled by msvc-19.44.35213, 64-bit
+2026-11-24 16:55:26 - afie.main - INFO - Initializing Redis connection...
+2026-11-24 16:55:28 - afie.main - INFO - ✓ Redis connection established
+2026-11-24 16:55:28 - afie.main - INFO - Initializing disease diagnosis model...
+2026-11-24 16:55:40 - afie.disease_model - INFO - Loading TFLite model: agriyouthnet_context_plus_int8.tflite
+2026-11-24 16:55:40 - afie.disease_model - INFO - ✓ Disease model loaded: v1.1b, 10 classes, size=176.8 KB
+2026-11-24 16:55:40 - afie.main - INFO - ✓ Disease model ready: v1.1b (176.82 KB, ? classes)
+2026-11-24 16:55:40 - afie.main - INFO - Checking feature flags...
+2026-11-24 16:55:40 - afie.main - INFO - ✓ Active features: farm_profiler, disease_diagnosis
+2026-11-24 16:55:40 - afie.main - INFO - ============================================================
+2026-11-24 16:55:40 - afie.main - INFO - ✅ AFIE SERVICE STARTED SUCCESSFULLY
+2026-11-24 16:55:40 - afie.main - INFO - ✅ WEEK 7-8 MODULES INTEGRATED: 0/5 active
+2026-11-24 16:55:40 - afie.main - INFO - ✅ DISEASE DIAGNOSIS: active (AgriYouthNet-Context+)
+2026-11-24 16:55:40 - afie.main - INFO - ============================================================
